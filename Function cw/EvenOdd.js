@@ -1,0 +1,10 @@
+const prompt = require("prompt-sync")();
+
+const number = Number(prompt("Enter a number: "));
+if(number % 2 == 0){
+	console.log("It is an even number");
+}
+else if(number % 2 != 0){
+
+	console.log("It is an odd number")
+}
